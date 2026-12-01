@@ -1,0 +1,285 @@
+{
+ "n_shared_genes": 13664,
+ "n_gtex": 352,
+ "n_gse": 54,
+ "eval_individuals": [
+  "Individual 1",
+  "Individual 2",
+  "Individual 3",
+  "Individual 4",
+  "Individual 5",
+  "Individual 6"
+ ],
+ "replication": {
+  "cov": {
+   "rho": {
+    "observed": 0.3451,
+    "perm_GSE_within_ind": {
+     "null_mean": -0.005,
+     "null_q975": 0.2175,
+     "null_max": 0.3509,
+     "p": 0.002
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.003,
+     "null_q975": 0.3259,
+     "null_max": 0.4177,
+     "p": 0.017
+    },
+    "bootstrap95": [
+     0.0799,
+     0.4384
+    ]
+   },
+   "conc_topGTEx_50": {
+    "observed": 0.96,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4955,
+     "null_q975": 0.84,
+     "null_max": 0.94,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5044,
+     "null_q975": 0.94,
+     "null_max": 1.0,
+     "p": 0.023
+    },
+    "bootstrap95": [
+     0.64,
+     0.98
+    ]
+   },
+   "conc_topGSE_50": {
+    "observed": 1.0,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4945,
+     "null_q975": 0.88,
+     "null_max": 0.96,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5009,
+     "null_q975": 0.96,
+     "null_max": 1.0,
+     "p": 0.004
+    },
+    "bootstrap95": [
+     0.72,
+     1.0
+    ]
+   },
+   "conc_topGTEx_200": {
+    "observed": 0.93,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4965,
+     "null_q975": 0.8151,
+     "null_max": 0.895,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.503,
+     "null_q975": 0.9151,
+     "null_max": 0.96,
+     "p": 0.019
+    },
+    "bootstrap95": [
+     0.6349,
+     0.96
+    ]
+   },
+   "conc_topGSE_200": {
+    "observed": 0.99,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4931,
+     "null_q975": 0.85,
+     "null_max": 0.94,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5012,
+     "null_q975": 0.9351,
+     "null_max": 0.985,
+     "p": 0.001
+    },
+    "bootstrap95": [
+     0.7,
+     0.995
+    ]
+   },
+   "conc_topGTEx_1000": {
+    "observed": 0.92,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4962,
+     "null_q975": 0.7971,
+     "null_max": 0.862,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5004,
+     "null_q975": 0.889,
+     "null_max": 0.949,
+     "p": 0.007
+    },
+    "bootstrap95": [
+     0.603,
+     0.94
+    ]
+   },
+   "conc_topGSE_1000": {
+    "observed": 0.925,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4947,
+     "null_q975": 0.808,
+     "null_max": 0.92,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.4998,
+     "null_q975": 0.903,
+     "null_max": 0.968,
+     "p": 0.013
+    },
+    "bootstrap95": [
+     0.6499,
+     0.955
+    ]
+   }
+  },
+  "cov_RIN": {
+   "rho": {
+    "observed": 0.3232,
+    "perm_GSE_within_ind": {
+     "null_mean": -0.0036,
+     "null_q975": 0.1948,
+     "null_max": 0.2641,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.0035,
+     "null_q975": 0.3273,
+     "null_max": 0.406,
+     "p": 0.03
+    },
+    "bootstrap95": [
+     0.0387,
+     0.4202
+    ]
+   },
+   "conc_topGTEx_50": {
+    "observed": 0.94,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4972,
+     "null_q975": 0.84,
+     "null_max": 0.94,
+     "p": 0.002
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5037,
+     "null_q975": 0.94,
+     "null_max": 1.0,
+     "p": 0.036
+    },
+    "bootstrap95": [
+     0.56,
+     0.98
+    ]
+   },
+   "conc_topGSE_50": {
+    "observed": 0.98,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4958,
+     "null_q975": 0.8,
+     "null_max": 0.92,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5027,
+     "null_q975": 0.9405,
+     "null_max": 1.0,
+     "p": 0.011
+    },
+    "bootstrap95": [
+     0.62,
+     1.0
+    ]
+   },
+   "conc_topGTEx_200": {
+    "observed": 0.895,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4968,
+     "null_q975": 0.81,
+     "null_max": 0.875,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5023,
+     "null_q975": 0.91,
+     "null_max": 0.955,
+     "p": 0.037
+    },
+    "bootstrap95": [
+     0.5349,
+     0.95
+    ]
+   },
+   "conc_topGSE_200": {
+    "observed": 0.975,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4943,
+     "null_q975": 0.7651,
+     "null_max": 0.86,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5017,
+     "null_q975": 0.93,
+     "null_max": 0.985,
+     "p": 0.006
+    },
+    "bootstrap95": [
+     0.5949,
+     0.985
+    ]
+   },
+   "conc_topGTEx_1000": {
+    "observed": 0.866,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4968,
+     "null_q975": 0.757,
+     "null_max": 0.833,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.4994,
+     "null_q975": 0.888,
+     "null_max": 0.948,
+     "p": 0.045
+    },
+    "bootstrap95": [
+     0.4709,
+     0.928
+    ]
+   },
+   "conc_topGSE_1000": {
+    "observed": 0.882,
+    "perm_GSE_within_ind": {
+     "null_mean": 0.4956,
+     "null_q975": 0.73,
+     "null_max": 0.813,
+     "p": 0.001
+    },
+    "perm_GTEx_donors": {
+     "null_mean": 0.5007,
+     "null_q975": 0.897,
+     "null_max": 0.965,
+     "p": 0.039
+    },
+    "bootstrap95": [
+     0.5349,
+     0.941
+    ]
+   }
+  }
+ }
+}

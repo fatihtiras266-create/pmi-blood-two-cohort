@@ -1,0 +1,11 @@
+name: pmi-blood
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy=2.4.6
+  - pandas=3.1.1
+  - scipy=1.17.1
+  - scikit-learn=1.5.2
+  - joblib=1.6.0
+  - matplotlib=3.11.2

@@ -1,0 +1,156 @@
+{
+ "n_filtered_genes": 14746,
+ "n_published_found": 30,
+ "n_published_pass_filter": 30,
+ "fixed_published_random5fold_x10": {
+  "RMSE_mean": 4.35,
+  "RMSE_SD": 0.35,
+  "RMSE_range": [
+   3.97,
+   5.06
+  ]
+ },
+ "fixed_published_LOIO": {
+  "RMSE": 5.39,
+  "baseline_RMSE": 9.67,
+  "r": 0.83,
+  "R2": 0.65,
+  "RMSE_minus_baseline": -4.28,
+  "boot95_diff": [
+   -5.15,
+   -3.07
+  ]
+ },
+ "fulldata_selection_LOIO": {
+  "5": {
+   "RMSE": 5.27,
+   "baseline_RMSE": 9.67,
+   "r": 0.82,
+   "R2": 0.66
+  },
+  "10": {
+   "RMSE": 5.43,
+   "baseline_RMSE": 9.67,
+   "r": 0.8,
+   "R2": 0.64
+  },
+  "30": {
+   "RMSE": 5.5,
+   "baseline_RMSE": 9.67,
+   "r": 0.8,
+   "R2": 0.63
+  }
+ },
+ "fulldata_selection_perm_null_k30": {
+  "n": 1000,
+  "null_mean": 6.91,
+  "null_p5": 6.19,
+  "null_min": 5.5,
+  "null_max": 9.61,
+  "n_le_obs": 0,
+  "p": 0.001
+ },
+ "infold_selection_LOIO": {
+  "5": {
+   "RMSE": 9.26,
+   "baseline_RMSE": 9.67,
+   "r": 0.35,
+   "R2": -0.04,
+   "boot95_diff": [
+    -2.32,
+    1.53
+   ]
+  },
+  "10": {
+   "RMSE": 9.31,
+   "baseline_RMSE": 9.67,
+   "r": 0.37,
+   "R2": -0.05,
+   "boot95_diff": [
+    -2.35,
+    1.64
+   ]
+  },
+  "30": {
+   "RMSE": 9.0,
+   "baseline_RMSE": 9.67,
+   "r": 0.42,
+   "R2": 0.02,
+   "boot95_diff": [
+    -2.52,
+    1.07
+   ]
+  }
+ },
+ "infold_k10_per_individual": {
+  "Individual 1": {
+   "bias": -8.2,
+   "RMSE": 9.8,
+   "within_r": 0.78
+  },
+  "Individual 2": {
+   "bias": 2.6,
+   "RMSE": 7.4,
+   "within_r": 0.47
+  },
+  "Individual 3": {
+   "bias": -6.2,
+   "RMSE": 9.4,
+   "within_r": 0.44
+  },
+  "Individual 4": {
+   "bias": 3.3,
+   "RMSE": 5.7,
+   "within_r": 0.88
+  },
+  "Individual 5": {
+   "bias": 14.8,
+   "RMSE": 15.7,
+   "within_r": 0.89
+  },
+  "Individual 6": {
+   "bias": -5.1,
+   "RMSE": 7.8,
+   "within_r": 0.77
+  },
+  "Individual 7": {
+   "bias": -1.8,
+   "RMSE": 3.7,
+   "within_r": null
+  }
+ },
+ "infold_selection_random5fold_x5": {
+  "5": {
+   "RMSE": 6.68,
+   "r": 0.69
+  },
+  "10": {
+   "RMSE": 6.58,
+   "r": 0.7
+  },
+  "30": {
+   "RMSE": 6.35,
+   "r": 0.72
+  }
+ },
+ "median_between_individual_variance_share": 0.45,
+ "within_person_model": {
+  "5": {
+   "RMSE": 6.12,
+   "zero_change_baseline_RMSE": 7.37
+  },
+  "10": {
+   "RMSE": 6.07,
+   "zero_change_baseline_RMSE": 7.37
+  },
+  "30": {
+   "RMSE": 5.7,
+   "zero_change_baseline_RMSE": 7.37
+  },
+  "perm_null_k10": {
+   "n": 1000,
+   "null_mean": 8.13,
+   "p": 0.003
+  }
+ }
+}

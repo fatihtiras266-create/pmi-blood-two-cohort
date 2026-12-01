@@ -1,0 +1,80 @@
+{
+ "cv": {
+  "covariates_with_batch": {
+   "RMSE": 4.1113,
+   "MAE": 3.4222,
+   "rho": 0.2483,
+   "R2": 0.0602
+  },
+  "covariates_no_batch": {
+   "RMSE": 4.1154,
+   "MAE": 3.4278,
+   "rho": 0.2329,
+   "R2": 0.0583
+  },
+  "panel_k30": {
+   "RMSE": 2.6438,
+   "MAE": 2.0933,
+   "rho": 0.7987,
+   "R2": 0.6113
+  },
+  "covariates_with_batch_plus_panel": {
+   "RMSE": 2.9043,
+   "MAE": 2.3156,
+   "rho": 0.74,
+   "R2": 0.531
+  },
+  "covariates_no_batch_plus_panel": {
+   "RMSE": 2.6729,
+   "MAE": 2.1105,
+   "rho": 0.7909,
+   "R2": 0.6027
+  },
+  "antiga30_fixed": {
+   "RMSE": 3.6309,
+   "MAE": 2.9146,
+   "rho": 0.5128,
+   "R2": 0.2669
+  }
+ },
+ "n_batch_levels": 99,
+ "antiga_in_gtex": 30,
+ "antiga_in_shared": 30,
+ "gain_panel_over_covariates_with_batch": {
+  "rmse_gain": 1.2069,
+  "CI95": [
+   0.9855,
+   1.4506
+  ],
+  "p_two_sided": 0.001
+ },
+ "gain_panel_over_covariates_no_batch": {
+  "rmse_gain": 1.4422,
+  "CI95": [
+   1.2101,
+   1.6807
+  ],
+  "p_two_sided": 0.001
+ },
+ "gain_selected_panel_over_antiga30": {
+  "rmse_gain": 0.9871,
+  "CI95": [
+   0.7326,
+   1.2294
+  ],
+  "p_two_sided": 0.001
+ },
+ "random30": {
+  "n": 200,
+  "RMSE_mean": 3.9504,
+  "RMSE_q025": 3.5977,
+  "RMSE_q975": 4.1668,
+  "RMSE_min": 3.3824,
+  "rho_mean": 0.3624,
+  "rho_q975": 0.5438,
+  "rho_max": 0.6096,
+  "antiga_RMSE_percentile": 3.0,
+  "antiga_rho_percentile": 95.5,
+  "p_antiga_better_than_random_RMSE": 0.0348
+ }
+}

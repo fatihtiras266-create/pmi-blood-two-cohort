@@ -1,0 +1,7 @@
+# Downloaded and derived data (public; recreated by run_all.sh)
+ham/
+veri/
+sonuclar/
+figures/out/
+__pycache__/
+*.pyc

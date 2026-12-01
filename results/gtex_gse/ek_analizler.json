@@ -1,0 +1,518 @@
+{
+ "n_histone_genes_in_shared": 39,
+ "A_random_gene_sets": {
+  "20": {
+   "n_sets": 1000,
+   "observed_within_rho": 0.813,
+   "null_within_rho_mean": 0.379,
+   "null_within_rho_q975": 0.696,
+   "null_within_rho_max": 0.823,
+   "p_within_rho": 0.003,
+   "frac_random_sets_within_rho_gt0": 0.961,
+   "n_sets_cv": 200,
+   "observed_gtex_cv_RMSE": 2.746,
+   "null_gtex_cv_RMSE_mean": 4.033,
+   "null_gtex_cv_RMSE_q025": 3.764,
+   "null_gtex_cv_RMSE_min": 3.483,
+   "p_gtex_cv_RMSE": 0.005
+  },
+  "30": {
+   "n_sets": 1000,
+   "observed_within_rho": 0.796,
+   "null_within_rho_mean": 0.39,
+   "null_within_rho_q975": 0.696,
+   "null_within_rho_max": 0.817,
+   "p_within_rho": 0.003,
+   "frac_random_sets_within_rho_gt0": 0.971,
+   "n_sets_cv": 200,
+   "observed_gtex_cv_RMSE": 2.644,
+   "null_gtex_cv_RMSE_mean": 3.962,
+   "null_gtex_cv_RMSE_q025": 3.635,
+   "null_gtex_cv_RMSE_min": 3.283,
+   "p_gtex_cv_RMSE": 0.005
+  }
+ },
+ "B_histone_excluded": {
+  "5": {
+   "gtex_cv": {
+    "RMSE": 3.438,
+    "MAE": 2.816,
+    "rho": 0.596,
+    "R2": 0.342,
+    "baseline_RMSE": 4.257
+   },
+   "transfer": {
+    "within_rho_mean": 0.646,
+    "within_rho": {
+     "Individual 1": 0.87,
+     "Individual 2": 0.58,
+     "Individual 3": -0.17,
+     "Individual 4": 0.98,
+     "Individual 5": 0.75,
+     "Individual 6": 0.86
+    },
+    "pooled_rho": 0.712,
+    "uncal_RMSE": 10.52,
+    "uncal_MAE": 8.36,
+    "uncal_bias": -7.32,
+    "LOIOcal_RMSE": 6.61,
+    "LOIOcal_MAE": 5.27,
+    "LOIOcal_rho": 0.66,
+    "LOIO_mean_baseline_RMSE": 9.67,
+    "LOIO_mean_baseline_MAE": 7.85,
+    "perm_within_rho": {
+     "n": 1000,
+     "null_mean": 0.0,
+     "null_q975": 0.623,
+     "p": 0.017
+    }
+   },
+   "n_overlap_with_unexcluded": 0,
+   "n_histone_in_unexcluded": 5,
+   "genes": [
+    "GADD45G",
+    "ENSG00000278743",
+    "NAMPT-AS1",
+    "MIR23AHG",
+    "SLC39A1"
+   ]
+  },
+  "10": {
+   "gtex_cv": {
+    "RMSE": 3.126,
+    "MAE": 2.538,
+    "rho": 0.681,
+    "R2": 0.456,
+    "baseline_RMSE": 4.257
+   },
+   "transfer": {
+    "within_rho_mean": 0.84,
+    "within_rho": {
+     "Individual 1": 0.95,
+     "Individual 2": 0.62,
+     "Individual 3": 0.67,
+     "Individual 4": 0.98,
+     "Individual 5": 0.89,
+     "Individual 6": 0.93
+    },
+    "pooled_rho": 0.746,
+    "uncal_RMSE": 10.19,
+    "uncal_MAE": 7.99,
+    "uncal_bias": -7.32,
+    "LOIOcal_RMSE": 6.59,
+    "LOIOcal_MAE": 5.14,
+    "LOIOcal_rho": 0.686,
+    "LOIO_mean_baseline_RMSE": 9.67,
+    "LOIO_mean_baseline_MAE": 7.85,
+    "perm_within_rho": {
+     "n": 1000,
+     "null_mean": 0.005,
+     "null_q975": 0.634,
+     "p": 0.001
+    }
+   },
+   "n_overlap_with_unexcluded": 2,
+   "n_histone_in_unexcluded": 8,
+   "genes": [
+    "GADD45G",
+    "ENSG00000278743",
+    "NAMPT-AS1",
+    "MIR23AHG",
+    "SLC39A1",
+    "MIR223HG",
+    "MAFK",
+    "TM9SF1",
+    "SEC23B",
+    "RHOB"
+   ]
+  },
+  "20": {
+   "gtex_cv": {
+    "RMSE": 2.9,
+    "MAE": 2.335,
+    "rho": 0.739,
+    "R2": 0.532,
+    "baseline_RMSE": 4.257
+   },
+   "transfer": {
+    "within_rho_mean": 0.827,
+    "within_rho": {
+     "Individual 1": 0.87,
+     "Individual 2": 0.53,
+     "Individual 3": 0.78,
+     "Individual 4": 0.97,
+     "Individual 5": 0.93,
+     "Individual 6": 0.88
+    },
+    "pooled_rho": 0.728,
+    "uncal_RMSE": 10.04,
+    "uncal_MAE": 7.93,
+    "uncal_bias": -7.32,
+    "LOIOcal_RMSE": 5.98,
+    "LOIOcal_MAE": 4.74,
+    "LOIOcal_rho": 0.715,
+    "LOIO_mean_baseline_RMSE": 9.67,
+    "LOIO_mean_baseline_MAE": 7.85,
+    "perm_within_rho": {
+     "n": 1000,
+     "null_mean": 0.001,
+     "null_q975": 0.67,
+     "p": 0.001
+    }
+   },
+   "n_overlap_with_unexcluded": 11,
+   "n_histone_in_unexcluded": 9,
+   "genes": [
+    "GADD45G",
+    "ENSG00000278743",
+    "NAMPT-AS1",
+    "MIR23AHG",
+    "SLC39A1",
+    "MIR223HG",
+    "MAFK",
+    "TM9SF1",
+    "SEC23B",
+    "RHOB",
+    "NSF",
+    "MFAP1",
+    "TMBIM6",
+    "SPATA2",
+    "MAVS",
+    "ENSG00000275888",
+    "HCG27",
+    "MAFG",
+    "COPB2",
+    "CCR1"
+   ]
+  },
+  "30": {
+   "gtex_cv": {
+    "RMSE": 2.846,
+    "MAE": 2.275,
+    "rho": 0.752,
+    "R2": 0.55,
+    "baseline_RMSE": 4.257
+   },
+   "transfer": {
+    "within_rho_mean": 0.786,
+    "within_rho": {
+     "Individual 1": 0.88,
+     "Individual 2": 0.75,
+     "Individual 3": 0.38,
+     "Individual 4": 0.98,
+     "Individual 5": 0.86,
+     "Individual 6": 0.86
+    },
+    "pooled_rho": 0.75,
+    "uncal_RMSE": 10.21,
+    "uncal_MAE": 8.06,
+    "uncal_bias": -7.32,
+    "LOIOcal_RMSE": 5.96,
+    "LOIOcal_MAE": 4.53,
+    "LOIOcal_rho": 0.727,
+    "LOIO_mean_baseline_RMSE": 9.67,
+    "LOIO_mean_baseline_MAE": 7.85,
+    "perm_within_rho": {
+     "n": 1000,
+     "null_mean": 0.002,
+     "null_q975": 0.672,
+     "p": 0.006
+    }
+   },
+   "n_overlap_with_unexcluded": 18,
+   "n_histone_in_unexcluded": 12,
+   "genes": [
+    "GADD45G",
+    "ENSG00000278743",
+    "NAMPT-AS1",
+    "MIR23AHG",
+    "SLC39A1",
+    "MIR223HG",
+    "MAFK",
+    "TM9SF1",
+    "SEC23B",
+    "RHOB",
+    "NSF",
+    "MFAP1",
+    "TMBIM6",
+    "SPATA2",
+    "MAVS",
+    "ENSG00000275888",
+    "HCG27",
+    "MAFG",
+    "COPB2",
+    "CCR1",
+    "CANT1",
+    "FADD",
+    "DNAJC5",
+    "TNFAIP6",
+    "GRB2",
+    "SLC35A2",
+    "C3AR1",
+    "CYREN",
+    "FPR2",
+    "MRPL55"
+   ]
+  }
+ },
+ "C_gse_pmi_le_gtex_max": {
+  "pmi_cutoff_h": 22.68,
+  "n_samples": 33,
+  "n_individuals": 7,
+  "eval_individuals": [
+   "Individual 4",
+   "Individual 5",
+   "Individual 6"
+  ],
+  "samples_per_individual": {
+   "Individual 1": 4,
+   "Individual 2": 4,
+   "Individual 3": 3,
+   "Individual 4": 7,
+   "Individual 5": 7,
+   "Individual 6": 6,
+   "Individual 7": 2
+  },
+  "pmi_range": [
+   2.35,
+   22.58
+  ],
+  "5": {
+   "within_rho_mean": 0.157,
+   "within_rho": {
+    "Individual 4": 0.39,
+    "Individual 5": -0.29,
+    "Individual 6": 0.37
+   },
+   "pooled_rho": 0.318,
+   "uncal_RMSE": 5.7,
+   "uncal_bias": -1.47,
+   "LOIOcal_RMSE": 5.71,
+   "LOIOcal_MAE": 4.72,
+   "LOIO_mean_baseline_RMSE": 5.99,
+   "LOIO_mean_baseline_MAE": 4.92
+  },
+  "10": {
+   "within_rho_mean": 0.473,
+   "within_rho": {
+    "Individual 4": 0.5,
+    "Individual 5": 0.21,
+    "Individual 6": 0.71
+   },
+   "pooled_rho": 0.454,
+   "uncal_RMSE": 5.33,
+   "uncal_bias": -1.47,
+   "LOIOcal_RMSE": 5.58,
+   "LOIOcal_MAE": 4.57,
+   "LOIO_mean_baseline_RMSE": 5.99,
+   "LOIO_mean_baseline_MAE": 4.92
+  },
+  "20": {
+   "within_rho_mean": 0.897,
+   "within_rho": {
+    "Individual 4": 0.96,
+    "Individual 5": 0.96,
+    "Individual 6": 0.77
+   },
+   "pooled_rho": 0.801,
+   "uncal_RMSE": 4.02,
+   "uncal_bias": -1.47,
+   "LOIOcal_RMSE": 3.4,
+   "LOIOcal_MAE": 2.71,
+   "LOIO_mean_baseline_RMSE": 5.99,
+   "LOIO_mean_baseline_MAE": 4.92,
+   "perm_within_rho": {
+    "n": 1000,
+    "null_mean": 0.004,
+    "p": 0.002
+   }
+  },
+  "30": {
+   "within_rho_mean": 0.907,
+   "within_rho": {
+    "Individual 4": 0.93,
+    "Individual 5": 0.96,
+    "Individual 6": 0.83
+   },
+   "pooled_rho": 0.722,
+   "uncal_RMSE": 4.16,
+   "uncal_bias": -1.47,
+   "LOIOcal_RMSE": 3.77,
+   "LOIOcal_MAE": 3.17,
+   "LOIO_mean_baseline_RMSE": 5.99,
+   "LOIO_mean_baseline_MAE": 4.92,
+   "perm_within_rho": {
+    "n": 1000,
+    "null_mean": 0.002,
+    "p": 0.003
+   }
+  }
+ },
+ "D_vein_site": {
+  "n_femoral": 33,
+  "n_subclavian": 21,
+  "femoral_per_individual": {
+   "Individual 1": [
+    5,
+    9
+   ],
+   "Individual 2": [
+    2,
+    9
+   ],
+   "Individual 3": [
+    4,
+    9
+   ],
+   "Individual 4": [
+    6,
+    9
+   ],
+   "Individual 5": [
+    7,
+    7
+   ],
+   "Individual 6": [
+    6,
+    8
+   ],
+   "Individual 7": [
+    3,
+    3
+   ]
+  },
+  "pmi_vs_femoral_partial_r": 0.063,
+  "20": {
+   "score_pmi_coef": 0.282,
+   "score_pmi_coef_without_vein": 0.283,
+   "score_pmi_p": 2.14e-12,
+   "score_femoral_coef": 0.094,
+   "score_femoral_se": 0.519,
+   "score_femoral_p": 0.8565,
+   "within_rho_mean_vein_removed": 0.805,
+   "within_rho_mean_original": 0.813
+  },
+  "30": {
+   "score_pmi_coef": 0.254,
+   "score_pmi_coef_without_vein": 0.253,
+   "score_pmi_p": 2.2e-10,
+   "score_femoral_coef": -0.069,
+   "score_femoral_se": 0.548,
+   "score_femoral_p": 0.9009,
+   "within_rho_mean_vein_removed": 0.781,
+   "within_rho_mean_original": 0.796
+  },
+  "replication_rho_original": 0.3451,
+  "replication_rho_vein_adjusted": 0.3392,
+  "conc_topGTEx_50_vein_adjusted": 0.92,
+  "conc_topGSE_50_vein_adjusted": 1.0,
+  "n_genes_abs_t_vein_ge_3.5": 111,
+  "panel30_vein_t": {
+   "H2AC21": -0.5,
+   "H2AC20": -0.6,
+   "H1-5": 1.49,
+   "H3C1": 0.31,
+   "H1-4": -0.02,
+   "H2AC4": -1.9,
+   "GADD45G": 0.4,
+   "H4C3": 0.84,
+   "ENSG00000278743": -0.33,
+   "H1-3": -0.08,
+   "NAMPT-AS1": 0.19,
+   "MIR23AHG": 0.95,
+   "SLC39A1": -0.55,
+   "MIR223HG": 1.02,
+   "MAFK": -0.65,
+   "TM9SF1": 1.58,
+   "SEC23B": -0.04,
+   "RHOB": -1.16,
+   "H2BC10": -0.16,
+   "NSF": -1.07,
+   "MFAP1": 3.36,
+   "TMBIM6": 0.76,
+   "H3C13": 0.68,
+   "SPATA2": -0.03,
+   "H1-2": -1.64,
+   "MAVS": 0.56,
+   "ENSG00000275888": -0.0,
+   "H2BC5": -2.31,
+   "HCG27": 2.36,
+   "MAFG": 0.77
+  },
+  "panel30_n_abs_vein_t_ge_2": 3
+ },
+ "E_calibration_bootstrap": {
+  "20": {
+   "LOIOcal_RMSE": 6.95,
+   "LOIOcal_RMSE_CI95": [
+    4.63,
+    9.58
+   ],
+   "baseline_RMSE": 9.67,
+   "baseline_RMSE_CI95": [
+    8.73,
+    10.52
+   ],
+   "diff_baseline_minus_cal": 2.72,
+   "diff_CI95": [
+    0.12,
+    5.21
+   ],
+   "frac_boot_diff_gt0": 0.982,
+   "per_individual_cal_RMSE": {
+    "Individual 1": 4.46,
+    "Individual 2": 5.8,
+    "Individual 3": 12.54,
+    "Individual 4": 4.55,
+    "Individual 5": 4.57,
+    "Individual 6": 6.49,
+    "Individual 7": 3.73
+   },
+   "per_individual_baseline_RMSE": {
+    "Individual 1": 8.62,
+    "Individual 2": 10.24,
+    "Individual 3": 10.44,
+    "Individual 4": 9.38,
+    "Individual 5": 11.61,
+    "Individual 6": 9.35,
+    "Individual 7": 2.69
+   }
+  },
+  "30": {
+   "LOIOcal_RMSE": 6.45,
+   "LOIOcal_RMSE_CI95": [
+    4.37,
+    8.36
+   ],
+   "baseline_RMSE": 9.67,
+   "baseline_RMSE_CI95": [
+    8.73,
+    10.52
+   ],
+   "diff_baseline_minus_cal": 3.23,
+   "diff_CI95": [
+    1.31,
+    5.54
+   ],
+   "frac_boot_diff_gt0": 1.0,
+   "per_individual_cal_RMSE": {
+    "Individual 1": 6.33,
+    "Individual 2": 6.05,
+    "Individual 3": 10.62,
+    "Individual 4": 3.48,
+    "Individual 5": 4.42,
+    "Individual 6": 5.81,
+    "Individual 7": 2.7
+   },
+   "per_individual_baseline_RMSE": {
+    "Individual 1": 8.62,
+    "Individual 2": 10.24,
+    "Individual 3": 10.44,
+    "Individual 4": 9.38,
+    "Individual 5": 11.61,
+    "Individual 6": 9.35,
+    "Individual 7": 2.69
+   }
+  }
+ }
+}

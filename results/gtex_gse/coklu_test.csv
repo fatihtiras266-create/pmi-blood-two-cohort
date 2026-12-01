@@ -1,0 +1,83 @@
+family,hypothesis,analysis,estimate,p,p_adj,method
+confirmatory,H1,"Gene-level replication rho (cov), within-individual null",0.3451,0.002,0.008,Holm
+confirmatory,H1,"Gene-level replication rho (cov), across-donor null",0.3451,0.017,0.02,Holm
+confirmatory,H3,"Transfer k=30, within-individual rho",0.796,0.003,0.009,Holm
+confirmatory,H5,Transfer k=30 after cov+RIN+batch adjustment,0.717,0.01,0.02,Holm
+exploratory,H1 (secondary),"Replication conc_topGTEx_50 (cov), within-individual null",0.96,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_50 (cov), across-donor null",0.96,0.023,0.0326,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_50 (cov), within-individual null",1.0,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_50 (cov), across-donor null",1.0,0.004,0.008,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_200 (cov), within-individual null",0.93,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_200 (cov), across-donor null",0.93,0.019,0.0274,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_200 (cov), within-individual null",0.99,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_200 (cov), across-donor null",0.99,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_1000 (cov), within-individual null",0.92,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_1000 (cov), across-donor null",0.92,0.007,0.0114,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_1000 (cov), within-individual null",0.925,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_1000 (cov), across-donor null",0.925,0.013,0.0199,BH-FDR
+exploratory,H1 (secondary),"Replication rho (cov_RIN), within-individual null",0.3232,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication rho (cov_RIN), across-donor null",0.3232,0.03,0.0411,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_50 (cov_RIN), within-individual null",0.94,0.002,0.0047,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_50 (cov_RIN), across-donor null",0.94,0.036,0.0476,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_50 (cov_RIN), within-individual null",0.98,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_50 (cov_RIN), across-donor null",0.98,0.011,0.0175,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_200 (cov_RIN), within-individual null",0.895,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_200 (cov_RIN), across-donor null",0.895,0.037,0.0481,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_200 (cov_RIN), within-individual null",0.975,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_200 (cov_RIN), across-donor null",0.975,0.006,0.0102,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_1000 (cov_RIN), within-individual null",0.866,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGTEx_1000 (cov_RIN), across-donor null",0.866,0.045,0.0566,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_1000 (cov_RIN), within-individual null",0.882,0.001,0.0025,BH-FDR
+exploratory,H1 (secondary),"Replication conc_topGSE_1000 (cov_RIN), across-donor null",0.882,0.039,0.0499,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=5,0.23,0.3007,0.3399,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=10,0.408,0.1479,0.1722,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=20,0.813,0.001,0.0025,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=50,0.666,0.017,0.025,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=100,0.69,0.007,0.0114,BH-FDR
+exploratory,H3 (sensitivity),Transfer k=200,0.692,0.003,0.0062,BH-FDR
+exploratory,H5 (sensitivity),Transfer k=10 after cov+RIN+batch adjustment,0.213,0.3107,0.3462,BH-FDR
+exploratory,Random gene sets,"Selected k=20 vs random sets, within-individual rho",0.813,0.003,0.0062,BH-FDR
+exploratory,Random gene sets,"Selected k=20 vs random sets, GTEx CV RMSE",2.746,0.005,0.0093,BH-FDR
+exploratory,Random gene sets,"Selected k=30 vs random sets, within-individual rho",0.796,0.003,0.0062,BH-FDR
+exploratory,Random gene sets,"Selected k=30 vs random sets, GTEx CV RMSE",2.644,0.005,0.0093,BH-FDR
+exploratory,Histone-excluded (post hoc),Transfer k=5 without histone genes,0.646,0.017,0.025,BH-FDR
+exploratory,Histone-excluded (post hoc),Transfer k=10 without histone genes,0.84,0.001,0.0025,BH-FDR
+exploratory,Histone-excluded (post hoc),Transfer k=20 without histone genes,0.827,0.001,0.0025,BH-FDR
+exploratory,Histone-excluded (post hoc),Transfer k=30 without histone genes,0.786,0.006,0.0102,BH-FDR
+exploratory,Time-range subset,"Transfer k=20, PMI <= 22.68 h",0.897,0.002,0.0047,BH-FDR
+exploratory,Vein site,Femoral effect on k=20 score,0.094,0.8565,0.879,BH-FDR
+exploratory,Time-range subset,"Transfer k=30, PMI <= 22.68 h",0.907,0.003,0.0062,BH-FDR
+exploratory,Vein site,Femoral effect on k=30 score,-0.069,0.9009,0.9126,BH-FDR
+exploratory,Reverse transfer,GSE163207 panel applied to GTEx,0.357,0.012,0.0187,BH-FDR
+exploratory,Composition,Myeloid-lymphoid axis vs GTEx ischemic time,-0.026,0.625,0.6678,BH-FDR
+exploratory,Degradation proxies,GTEx CV RMSE gain of panel over proxies,1.698,0.001,0.0025,BH-FDR
+exploratory,Degradation proxies,k=20 within-individual rho after GSE163207 proxies (incl. PC1),0.721,0.001,0.0025,BH-FDR
+exploratory,Degradation proxies,k=20 within-individual rho after GSE163207 proxies (excl. PC1),0.709,0.001,0.0025,BH-FDR
+exploratory,Degradation proxies,k=30 within-individual rho after GSE163207 proxies (incl. PC1),0.621,0.001,0.0025,BH-FDR
+exploratory,Degradation proxies,k=30 within-individual rho after GSE163207 proxies (excl. PC1),0.683,0.001,0.0025,BH-FDR
+exploratory,Degradation proxies,GTEx SMRIN vs ischemic time,-0.217,4.01e-05,0.0005,BH-FDR
+exploratory,Degradation proxies,GTEx SM3PBMN vs ischemic time,0.088,0.0994,0.1211,BH-FDR
+exploratory,Degradation proxies,GTEx SMEXNCRT vs ischemic time,0.095,0.0753,0.0932,BH-FDR
+exploratory,Degradation proxies,GTEx SMNTRNRT vs ischemic time,-0.119,0.0259,0.0361,BH-FDR
+exploratory,Degradation proxies,GTEx SMNTERRT vs ischemic time,-0.152,0.00434,0.0085,BH-FDR
+exploratory,Degradation proxies,GTEx SMRRNART vs ischemic time,0.082,0.125,0.1477,BH-FDR
+exploratory,Degradation proxies,GTEx SMMDCVCV vs ischemic time,0.149,0.00524,0.0095,BH-FDR
+exploratory,Degradation proxies,GTEx SMGNSDTC vs ischemic time,-0.082,0.123,0.1476,BH-FDR
+exploratory,Degradation proxies,GTEx mito_frac vs ischemic time,0.058,0.277,0.3177,BH-FDR
+exploratory,Histone alternative,GTEx reticulocyte score vs ischemic time,0.016,0.761,0.7914,BH-FDR
+exploratory,Histone alternative,GTEx immature_granulocyte score vs ischemic time,-0.018,0.734,0.7737,BH-FDR
+exploratory,Histone alternative,GTEx proliferation score vs ischemic time,-0.147,0.00581,0.0102,BH-FDR
+exploratory,Histone alternative,GTEx histone score vs ischemic time,0.315,1.49e-09,0.0,BH-FDR
+exploratory,Histone alternative,GTEx reticulocyte score vs histone score,-0.002,0.969,0.969,BH-FDR
+exploratory,Histone alternative,GTEx immature_granulocyte score vs histone score,0.324,4.96e-10,0.0,BH-FDR
+exploratory,Histone alternative,GTEx proliferation score vs histone score,0.305,5.46e-09,0.0,BH-FDR
+exploratory,Histone alternative,GTEx histone score vs time given marker scores,0.393,1.85e-14,0.0,BH-FDR
+exploratory,Histone alternative,"GTEx histone score vs time given markers, cov, RIN",0.361,2.87e-12,0.0,BH-FDR
+exploratory,Histone alternative,GTEx histone score by Hardy type (Kruskal-Wallis),,0.415,0.4559,BH-FDR
+exploratory,Histone alternative,GTEx histone score vs RIN,-0.036,0.504,0.546,BH-FDR
+exploratory,Methodological study,Full-data selection vs within-person permutation null (k=30),5.5,0.001,0.0025,BH-FDR
+exploratory,Methodological study,Within-person model vs permutation null (k=10),6.07,0.003,0.0062,BH-FDR
+exploratory,Covariate baseline,Panel gain over covariates incl. batch (GTEx CV RMSE),1.2069,0.001,0.0025,BH-FDR
+exploratory,Covariate baseline,Panel gain over covariates excl. batch (GTEx CV RMSE),1.4422,0.001,0.0025,BH-FDR
+exploratory,Published 30 transcripts,Antiga 30 fixed panel vs random 30-gene sets (GTEx CV RMSE),3.6309,0.0348,0.0468,BH-FDR
+exploratory,Published 30 transcripts,Selected panel vs Antiga 30 (GTEx CV RMSE gain),0.9871,0.001,0.0025,BH-FDR

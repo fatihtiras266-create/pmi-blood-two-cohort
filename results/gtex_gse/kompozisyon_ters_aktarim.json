@@ -1,0 +1,83 @@
+{
+ "age_coding": {
+  "rho_age_dummies": 0.3451,
+  "rho_age_ordinal": 0.3712,
+  "conc_topGTEx_50_age_ordinal": 0.96
+ },
+ "composition": {
+  "n_myeloid": 9,
+  "n_lymphoid": 10,
+  "gtex_axis_vs_time_rho": -0.026,
+  "gtex_axis_vs_time_p": 0.625,
+  "gse_axis_within_rho_mean": 0.004,
+  "gse_myeloid_within_rho_mean": -0.7,
+  "gse_lymphoid_within_rho_mean": -0.655,
+  "adjusted_panel_gtex_cv_partial": {
+   "RMSE": 2.636,
+   "MAE": 2.067,
+   "rho": 0.805,
+   "R2": 0.619,
+   "baseline_RMSE": 4.273
+  },
+  "adjusted_panel_transfer": {
+   "within_rho_mean": 0.786,
+   "LOIOcal_RMSE": 5.55
+  },
+  "adjusted_panel_overlap_with_primary": 25
+ },
+ "reverse_transfer": {
+  "loio_within_rho_mean": 0.794,
+  "loio_within_rho": {
+   "Individual 1": 0.92,
+   "Individual 2": 0.65,
+   "Individual 3": 0.67,
+   "Individual 4": 0.87,
+   "Individual 5": 0.93,
+   "Individual 6": 0.74
+  },
+  "loio_RMSE": 9.35,
+  "gse_panel_to_gtex_rho": 0.357,
+  "perm_null_mean": 0.176,
+  "perm_null_q975": 0.336,
+  "perm_p": 0.012,
+  "n_down": 30,
+  "n_up": 0,
+  "overlap_with_gtex_panel": 0,
+  "genes": [
+   "C3AR1",
+   "CCR1",
+   "PLXDC2",
+   "CNDP2",
+   "ANXA5",
+   "ARHGAP1",
+   "SAMHD1",
+   "ACSL5",
+   "TSPAN14",
+   "XYLT1",
+   "GNS",
+   "GIMAP6",
+   "IRF2BPL",
+   "SLC8A1",
+   "CD180",
+   "MS4A7",
+   "RASGEF1B",
+   "CACUL1",
+   "RAB3D",
+   "MARCHF1",
+   "NIBAN1",
+   "TLR8",
+   "SLC35E3",
+   "E2F3",
+   "SDHC",
+   "FADD",
+   "ACTR2",
+   "CEBPD",
+   "PAG1",
+   "SSH2"
+  ]
+ },
+ "figure_oof_repeat0": {
+  "RMSE": 2.644,
+  "rho": 0.8
+ }
+}

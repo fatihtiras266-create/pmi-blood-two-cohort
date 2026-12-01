@@ -1,0 +1,272 @@
+[
+ {
+  "published": "AC100810.1",
+  "ensembl": [
+   "ENSG00000253982"
+  ],
+  "data_symbol": "CTD-2336O2.1",
+  "renamed": true,
+  "note": "Clone-based name; same Ensembl ID"
+ },
+ {
+  "published": "KLF10",
+  "ensembl": [
+   "ENSG00000155090"
+  ],
+  "data_symbol": "KLF10",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "MARCH6",
+  "ensembl": [
+   "ENSG00000145495"
+  ],
+  "data_symbol": "MARCH6",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "AIDA",
+  "ensembl": [
+   "ENSG00000186063"
+  ],
+  "data_symbol": "AIDA",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "APOPT1",
+  "ensembl": [
+   "ENSG00000256053"
+  ],
+  "data_symbol": "APOPT1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "C11orf96",
+  "ensembl": [
+   "ENSG00000187479"
+  ],
+  "data_symbol": "C11orf96",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "CISD2",
+  "ensembl": [
+   "ENSG00000145354"
+  ],
+  "data_symbol": "CISD2",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "PI4K2B",
+  "ensembl": [
+   "ENSG00000038210"
+  ],
+  "data_symbol": "PI4K2B",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "ZNF641",
+  "ensembl": [
+   "ENSG00000167528"
+  ],
+  "data_symbol": "ZNF641",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "AC083862.2",
+  "ensembl": [
+   "ENSG00000272941"
+  ],
+  "data_symbol": "RP11-134L10.1",
+  "renamed": true,
+  "note": "Symbol AC083862.2 = ENSG00000272941 in Ensembl r90-r99 (paper era); name reassigned to ENSG00000287733 from r102, which is not in this dataset."
+ },
+ {
+  "published": "NUDT5",
+  "ensembl": [
+   "ENSG00000165609"
+  ],
+  "data_symbol": "NUDT5",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "AAR2",
+  "ensembl": [
+   "ENSG00000131043"
+  ],
+  "data_symbol": "AAR2",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "GBF1",
+  "ensembl": [
+   "ENSG00000107862"
+  ],
+  "data_symbol": "GBF1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "MGAT2",
+  "ensembl": [
+   "ENSG00000168282"
+  ],
+  "data_symbol": "MGAT2",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "EFL1",
+  "ensembl": [
+   "ENSG00000140598"
+  ],
+  "data_symbol": "EFTUD1",
+  "renamed": true,
+  "note": "EFL1 is the current HGNC symbol of EFTUD1"
+ },
+ {
+  "published": "ATF6",
+  "ensembl": [
+   "ENSG00000118217"
+  ],
+  "data_symbol": "ATF6",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "FPR2",
+  "ensembl": [
+   "ENSG00000171049"
+  ],
+  "data_symbol": "FPR2",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "GPR183",
+  "ensembl": [
+   "ENSG00000169508"
+  ],
+  "data_symbol": "GPR183",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "TRIM35",
+  "ensembl": [
+   "ENSG00000104228"
+  ],
+  "data_symbol": "TRIM35",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "MS4A7",
+  "ensembl": [
+   "ENSG00000166927"
+  ],
+  "data_symbol": "MS4A7",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "SH2D3C",
+  "ensembl": [
+   "ENSG00000095370"
+  ],
+  "data_symbol": "SH2D3C",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "CCR1",
+  "ensembl": [
+   "ENSG00000163823"
+  ],
+  "data_symbol": "CCR1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "CNDP2",
+  "ensembl": [
+   "ENSG00000133313"
+  ],
+  "data_symbol": "CNDP2",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "POU2AF1",
+  "ensembl": [
+   "ENSG00000110777"
+  ],
+  "data_symbol": "POU2AF1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "GIMAP6",
+  "ensembl": [
+   "ENSG00000133561"
+  ],
+  "data_symbol": "GIMAP6",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "SAMHD1",
+  "ensembl": [
+   "ENSG00000101347"
+  ],
+  "data_symbol": "SAMHD1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "FADD",
+  "ensembl": [
+   "ENSG00000168040"
+  ],
+  "data_symbol": "FADD",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "AP3M1",
+  "ensembl": [
+   "ENSG00000185009"
+  ],
+  "data_symbol": "AP3M1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "C3AR1",
+  "ensembl": [
+   "ENSG00000171860"
+  ],
+  "data_symbol": "C3AR1",
+  "renamed": false,
+  "note": ""
+ },
+ {
+  "published": "HIBCH",
+  "ensembl": [
+   "ENSG00000198130"
+  ],
+  "data_symbol": "HIBCH",
+  "renamed": false,
+  "note": ""
+ }
+]
