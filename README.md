@@ -124,4 +124,6 @@ release 100 (`ham/annotation/ens100_names.tsv`, two tab-separated columns). The 
 
 ## License and citation
 
-Add a license file and the paper citation before making the repository public.
+This project is released under the [MIT License](LICENSE).
+
+The paper citation will be added here once the paper is published.
